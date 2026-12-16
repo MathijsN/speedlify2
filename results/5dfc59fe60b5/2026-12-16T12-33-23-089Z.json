@@ -1,0 +1,323 @@
+{
+  "url": "https://prologginreact.netlify.app/",
+  "name": "Next (React)",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1797424403089,
+  "date": "2026-12-16T12:33:23.089Z",
+  "runId": "2026-12-16T12-33-22-060Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 44638,
+  "error": null,
+  "variance": {
+    "min": 96,
+    "max": 100,
+    "spread": 4,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://prologginreact.netlify.app/",
+    "finalUrl": "https://prologginreact.netlify.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 82,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 783,
+      "lcp": 1594,
+      "si": 783,
+      "tbt": 39,
+      "tti": 1594,
+      "cls": 0.003,
+      "ttfb": 605,
+      "maxPotentialFid": 89,
+      "serverResponseTime": 4,
+      "networkRtt": 0,
+      "networkServerLatency": 5.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 5.5,
+      "resourceLoadDelay": 7.7,
+      "resourceLoadDuration": 5.7,
+      "elementRenderDelay": 32.6
+    },
+    "weight": {
+      "total": 154810,
+      "requests": 16,
+      "mainDocument": 3431,
+      "byType": {
+        "total": {
+          "bytes": 154810,
+          "requests": 13
+        },
+        "script": {
+          "bytes": 140954,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 3849,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 3573,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 3431,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2621,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 382,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 6,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 376,
+      "byGroup": {
+        "scriptEvaluation": 167.2,
+        "other": 94.4,
+        "styleLayout": 58.8,
+        "scriptParseCompile": 38,
+        "paintCompositeRender": 8.9,
+        "parseHTML": 8.8
+      },
+      "bootupMs": 152.6,
+      "longTasks": 1,
+      "longestTaskMs": 89
+    },
+    "dom": {
+      "elements": 62,
+      "depth": 8,
+      "maxChildren": 17
+    },
+    "waste": {
+      "unusedJsBytes": 54306,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 13300,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 11040.225,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 22,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 26
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3337,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-16T12:33:42.420Z",
+      "runtimeMs": 6374.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 590.6,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 652.2,
+    "elementRenderDelay": 21.1
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "Nextdotjs",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "next",
+        "react"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M9ZDGYKPNZ3A8GBSNP5Q3DRD"
+    },
+    "violations": 1,
+    "passes": 136,
+    "incomplete": 2,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Documents must have <title> element to aid in navigation",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"nl\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "e896a7a5b990",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1985250",
+          "cache-status": "\"Netlify Durable\"; hit; ttl=29550751\n\"Next.js\"; hit\n\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"8zg9lbdkph8wp\"",
+          "x-nextjs-prerender": "1, 1"
+        }
+      },
+      {
+        "hash": "e896a7a5b990",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1985260",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=29550741",
+          "etag": "W/\"8zg9lbdkph8wp\"",
+          "x-nextjs-prerender": "1, 1"
+        }
+      },
+      {
+        "hash": "e896a7a5b990",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1985267",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=29550734",
+          "etag": "W/\"8zg9lbdkph8wp\"",
+          "x-nextjs-prerender": "1, 1"
+        }
+      },
+      {
+        "hash": "e896a7a5b990",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1985273",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=29550728",
+          "etag": "W/\"8zg9lbdkph8wp\"",
+          "x-nextjs-prerender": "1, 1"
+        }
+      },
+      {
+        "hash": "e896a7a5b990",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=29550710",
+          "etag": "W/\"8zg9lbdkph8wp\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
