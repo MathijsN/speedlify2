@@ -1,0 +1,294 @@
+{
+  "url": "https://mathijsn.github.io/choices-choices-the-tech-stack",
+  "name": "Eleventy",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1797620307021,
+  "date": "2026-12-18T18:58:27.021Z",
+  "runId": "2026-12-18T18-57-30-232Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 36447,
+  "error": null,
+  "variance": {
+    "min": 93,
+    "max": 100,
+    "spread": 7,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://mathijsn.github.io/choices-choices-the-tech-stack",
+    "finalUrl": "https://mathijsn.github.io/choices-choices-the-tech-stack/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 96,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 783,
+      "lcp": 908,
+      "si": 783,
+      "tbt": 0,
+      "tti": 908,
+      "cls": 0,
+      "ttfb": 608,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 7,
+      "networkRtt": 0,
+      "networkServerLatency": 7.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 17.7,
+      "resourceLoadDelay": 6.6,
+      "resourceLoadDuration": 9.4,
+      "elementRenderDelay": 25.4
+    },
+    "weight": {
+      "total": 15004,
+      "requests": 9,
+      "mainDocument": 1592,
+      "byType": {
+        "total": {
+          "bytes": 9736,
+          "requests": 6
+        },
+        "image": {
+          "bytes": 4025,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 3589,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 1592,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 339,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 191,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "script": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 9736,
+          "requests": 6
+        }
+      },
+      "scripts": 0,
+      "stylesheets": 1,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 132.4,
+      "byGroup": {
+        "other": 59.6,
+        "styleLayout": 49.5,
+        "scriptEvaluation": 11.6,
+        "paintCompositeRender": 6.1,
+        "parseHTML": 4.1,
+        "scriptParseCompile": 1.5
+      },
+      "bootupMs": 11.2,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 47,
+      "depth": 8,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 6979.5,
+      "poorlyCachedCount": 2
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 16,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 8,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 757.5,
+      "consoleErrors": 3,
+      "baselineLimitedFeatures": 13
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 3483.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-18T18:58:40.239Z",
+      "runtimeMs": 5427.1
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1165.9,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 611.6,
+    "elementRenderDelay": 53.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "server": "GitHub.com",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "9324ca49eb7b87c72a003aee8adbc64868f1e53d",
+      "x-github-request-id": "2BE4:40B2:5C45B:96FF0:6B258254",
+      "x-served-by": "cache-bfi-krnt7300045-BFI"
+    },
+    "violations": 2,
+    "passes": 99,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "empty-heading",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "Headings should not be empty",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "li:nth-child(1) > article > h3",
+            "snippet": "<h3></h3>"
+          },
+          {
+            "selector": "li:nth-child(2) > article > h3",
+            "snippet": "<h3></h3>"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "7e073e00fa6c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "etag": "W/\"6b0418dc-e15\"",
+          "last-modified": "Mon, 23 Nov 2026 10:43:40 GMT",
+          "x-cache": "MISS",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "7e073e00fa6c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "6",
+          "etag": "W/\"6b0418dc-e15\"",
+          "last-modified": "Mon, 23 Nov 2026 10:43:40 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "7e073e00fa6c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "12",
+          "etag": "W/\"6b0418dc-e15\"",
+          "last-modified": "Mon, 23 Nov 2026 10:43:40 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      },
+      {
+        "hash": "7e073e00fa6c",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "18",
+          "etag": "W/\"6b0418dc-e15\"",
+          "last-modified": "Mon, 23 Nov 2026 10:43:40 GMT",
+          "x-cache": "HIT",
+          "x-proxy-cache": "MISS"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
