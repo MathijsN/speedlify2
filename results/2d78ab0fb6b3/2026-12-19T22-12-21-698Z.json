@@ -1,0 +1,319 @@
+{
+  "url": "https://prologgpartialinsvelte.netlify.app/",
+  "name": "SvelteKit",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1797718341698,
+  "date": "2026-12-19T22:12:21.698Z",
+  "runId": "2026-12-19T22-12-15-629Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 44875,
+  "error": null,
+  "variance": {
+    "min": 88,
+    "max": 93,
+    "spread": 5,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://prologgpartialinsvelte.netlify.app/",
+    "finalUrl": "https://prologgpartialinsvelte.netlify.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 93,
+      "accessibility": 95,
+      "best-practices": 96,
+      "seo": 83,
+      "agentic-browsing": 35
+    },
+    "timings": {
+      "fcp": 808,
+      "lcp": 1227,
+      "si": 808,
+      "tbt": 0,
+      "tti": 1227,
+      "cls": 0.169,
+      "ttfb": 627,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 25,
+      "networkRtt": 0,
+      "networkServerLatency": 26.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 27.2,
+      "resourceLoadDelay": 10.9,
+      "resourceLoadDuration": 110.6,
+      "elementRenderDelay": 24.2
+    },
+    "weight": {
+      "total": 106005,
+      "requests": 22,
+      "mainDocument": 2130,
+      "byType": {
+        "total": {
+          "bytes": 90827,
+          "requests": 18
+        },
+        "script": {
+          "bytes": 80785,
+          "requests": 12
+        },
+        "image": {
+          "bytes": 3907,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 3849,
+          "requests": 2
+        },
+        "document": {
+          "bytes": 2130,
+          "requests": 1
+        },
+        "font": {
+          "bytes": 156,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 12,
+      "stylesheets": 2,
+      "fonts": 2
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 395.2,
+      "byGroup": {
+        "other": 170,
+        "scriptEvaluation": 129.4,
+        "styleLayout": 60.9,
+        "parseHTML": 14.7,
+        "paintCompositeRender": 11.7,
+        "scriptParseCompile": 8.4
+      },
+      "bootupMs": 75.3,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 50,
+      "depth": 9,
+      "maxChildren": 6
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 11030.308333333334,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 19,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "weight": 7,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "weight": 1,
+          "nodes": 2
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "document-title",
+          "title": "Document doesn't have a `<title>` element",
+          "weight": 1,
+          "nodes": 1
+        },
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 2,
+      "baselineLimitedFeatures": 28
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2787.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-19T22:12:33.699Z",
+      "runtimeMs": 6714.6
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 608.2,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1246.1,
+    "elementRenderDelay": 33.3
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "icon": "Svelte",
+      "version": null,
+      "source": "dom",
+      "raw": null
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "sveltekit",
+        "svelte"
+      ],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01MA85V7XCJ1PTWSWGJP1R9SEX"
+    },
+    "violations": 1,
+    "passes": 133,
+    "incomplete": 2,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "document-title",
+        "impact": "serious",
+        "nodes": 1,
+        "help": "Documents must have <title> element to aid in navigation",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "5b85c38343b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+          "etag": "W/\"92e1dc2ec9749030c416c99849e1d52b-ssl\""
+        }
+      },
+      {
+        "hash": "5b85c38343b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "8",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535992",
+          "etag": "W/\"92e1dc2ec9749030c416c99849e1d52b-ssl\""
+        }
+      },
+      {
+        "hash": "5b85c38343b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "15",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535985",
+          "etag": "W/\"92e1dc2ec9749030c416c99849e1d52b-ssl\""
+        }
+      },
+      {
+        "hash": "5b85c38343b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "22",
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535978",
+          "etag": "W/\"92e1dc2ec9749030c416c99849e1d52b-ssl\""
+        }
+      },
+      {
+        "hash": "5b85c38343b1",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "cache-status": "\"Netlify Edge\"; hit; ttl=31535961",
+          "etag": "W/\"92e1dc2ec9749030c416c99849e1d52b-ssl\""
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
